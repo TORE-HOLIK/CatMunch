@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "catmunch:item/cooked_sweet_potato"
+  }
+}
